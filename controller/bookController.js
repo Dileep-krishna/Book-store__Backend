@@ -288,10 +288,10 @@ exports.makeBookPaymentController = async (req, res) => {
 
     const session = await stripe.checkout.sessions.create({
       payment_method_types: ["card"],
-      success_url: "http://localhost:5173/paymentsuccess",
-      cancel_url: "http://localhost:5173/paymenterror",
-      // success_url: "https://book-store-seven-liard.vercel.app/paymentsuccess",
-      // cancel_url: "https://book-store-seven-liard.vercel.app/paymenterror",
+      // success_url: "http://localhost:5173/paymentsuccess",
+      // cancel_url: "http://localhost:5173/paymenterror",
+      success_url: "https://book-store-frondend.vercel.app/paymentsuccess",
+      cancel_url: "https://book-store-frondend.vercel.app/paymenterror",
       line_items,
       mode: "payment",
     });
